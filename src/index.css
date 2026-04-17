@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-sans text-text-primary overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-title {
+    @apply text-2xl sm:text-3xl lg:text-4xl font-bold text-center mb-8 sm:mb-12 text-secondary;
+  }
+  
+  .btn-primary {
+    @apply inline-block px-6 sm:px-8 py-2.5 sm:py-3 bg-primary text-white font-semibold rounded-md transition-all duration-300 hover:bg-primary-hover hover:scale-105;
+  }
+  
+  .btn-secondary {
+    @apply inline-block px-6 sm:px-8 py-2.5 sm:py-3 bg-secondary text-white font-semibold rounded-md transition-all duration-300 hover:bg-primary;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-xl;
+  }
+  
+  .dropdown-menu {
+    @apply absolute top-full left-0 bg-white min-w-[200px] shadow-xl list-none py-2 opacity-0 invisible -translate-y-2 transition-all duration-300 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0;
+  }
+}
+
+@layer utilities {
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+  
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+}
